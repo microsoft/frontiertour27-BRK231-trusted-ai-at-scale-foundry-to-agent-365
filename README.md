@@ -65,7 +65,7 @@ Pick your next step based on your learning style:
 | Resource | What you'll get |
 |----------|-----------------|
 | **[Session Recording](https://aka.ms/ft27/brk231/youtube)** | A recording of session BRK231 by the session creator |
-| Slides: **[English](https://aka.ms/ft27/brk231/slides/en)** | Session slides for BRK231. More languages coming soon! |
+| Slides: **[English](https://aka.ms/ft27/brk231/slides/en)** \| **[German](https://aka.ms/ft27/brk231/slides/de)** | Session slides for BRK231 |
 | **[Learn Microsoft Foundry](https://aka.ms/AITourFoundryIntro)** | Get started building AI apps and agents with Microsoft Foundry |
 | **[Agent Academy](https://aka.ms/Agent-Academy)** | Learn to build agents with Microsoft Copilot Studio |
 | **[Learn Agent 365](https://aka.ms/A365Learn)** | Learn to observe, govern, and secure agents with Microsoft Agent 365 |

@@ -25,7 +25,7 @@ Before you deliver the session, please:
 
 | Resource | Link | Description |
 |---|---|---|
-| Delivery deck | Slides: [English](https://aka.ms/ft27/brk231/slides/en) | The session slides (English) |
+| Delivery deck | Slides: [English](https://aka.ms/ft27/brk231/slides/en) \| [German](https://aka.ms/ft27/brk231/slides/de) | The session slides |
 | Full session recording | [https://aka.ms/ft27/brk231/youtube](https://aka.ms/ft27/brk231/youtube) | The full session presentation, start to finish, including all three demos |
 | Demo flows | [demos/README.md](demos/README.md) | Per-demo walkthroughs and prompts |
 | Scenario and reference | [../docs/README.md](../docs/README.md) | Caldova personas and the build, ground, secure and govern, and scale model |
